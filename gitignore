@@ -1,0 +1,7 @@
+
+atm.db
+*.db
+__pycache__/
+*.pyc
+.env
+receipts/
